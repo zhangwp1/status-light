@@ -1,0 +1,8 @@
+[project]
+name = "status-light"
+version = "0.1.0"
+requires-python = ">=3.12"
+
+[project.scripts]
+status-light = "status_light.app:main"
+status-light-send = "status_light.send:main"

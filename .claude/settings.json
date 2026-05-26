@@ -1,0 +1,26 @@
+{
+  "hooks": {
+    "preToolUse": [
+      {
+        "command": "G:/ClaudeCodeProject/status_light/.venv/Scripts/python.exe -m status_light.send busy",
+        "matcher": ""
+      }
+    ],
+    "postToolUse": [
+      {
+        "command": "G:/ClaudeCodeProject/status_light/.venv/Scripts/python.exe -m status_light.send thinking",
+        "matcher": ""
+      }
+    ],
+    "stop": [
+      {
+        "command": "G:/ClaudeCodeProject/status_light/.venv/Scripts/python.exe -m status_light.send success",
+        "matcher": "completed"
+      },
+      {
+        "command": "G:/ClaudeCodeProject/status_light/.venv/Scripts/python.exe -m status_light.send error",
+        "matcher": "error"
+      }
+    ]
+  }
+}
